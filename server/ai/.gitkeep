@@ -1,0 +1,15 @@
+# AI Dine Server
+
+## Structure
+- `server.js` - Main Express entry point
+- `routes/` - API route definitions
+- `controllers/` - Request handlers
+- `services/` - Business logic
+- `data/` - JSON data files
+- `ai/` - AI integration (Phase 2)
+- `automation/` - Playwright automation (Phase 2)
+
+## Run
+```bash
+npm run dev
+```

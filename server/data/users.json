@@ -1,0 +1,20 @@
+[
+  {
+    "userId": "user_001",
+    "username": "harish",
+    "passwordHash": "$2b$10$Wu0VtU2o1z8f/NNPpIfzOOGYTIl2YOHlpzVFhtO3LVINnnUDiwmOy",
+    "name": "Harish"
+  },
+  {
+    "userId": "user_002",
+    "username": "demofoodie",
+    "passwordHash": "$2b$10$WDlSJtudeYicBHh5zvNHvupcFKhk74syptQnvLIg7ma.LtDR7jbZO",
+    "name": "Foodie"
+  },
+  {
+    "userId": "user_003",
+    "username": "judgeuser",
+    "passwordHash": "$2b$10$sR05BrhIp7vFVSCDbhOSJuLbeRNV13SIYXOvidWlUqYsv/AQLqYha",
+    "name": "Judge"
+  }
+]

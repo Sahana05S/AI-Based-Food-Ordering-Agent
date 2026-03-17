@@ -1,0 +1,157 @@
+[
+  {
+    "userId": "user_001",
+    "preferences": {
+      "veg": false,
+      "spicy": true,
+      "healthyPreference": false,
+      "budget": 500
+    },
+    "orderHistory": [
+      {
+        "orderId": "ORD_100",
+        "date": "2026-03-15",
+        "items": [
+          {
+            "id": 43,
+            "name": "Chicken Biryani",
+            "qty": 1,
+            "price": 280
+          }
+        ],
+        "total": 280
+      },
+      {
+        "orderId": "ORD_101",
+        "date": "2026-03-16",
+        "items": [
+          {
+            "id": 2,
+            "name": "Masala Dosa",
+            "qty": 2,
+            "price": 90
+          }
+        ],
+        "total": 180
+      },
+      {
+        "orderId": "ORD_1773734102170",
+        "date": "2026-03-17",
+        "items": [
+          {
+            "id": 23,
+            "name": "Mango Lassi",
+            "qty": 2,
+            "price": 80
+          }
+        ],
+        "total": 160
+      }
+    ],
+    "favoriteItems": [
+      43,
+      2,
+      47,
+      23
+    ],
+    "frequentCategories": [
+      "Meals",
+      "South Indian",
+      "Beverages"
+    ],
+    "geminiLogs": [
+      {
+        "timestamp": "2026-03-17T07:55:02.140Z",
+        "query": "Order 2 mango lassi",
+        "response": {
+          "intent": "order",
+          "items": [
+            {
+              "name": "mango lassi",
+              "quantity": 2
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "userId": "user_002",
+    "preferences": {
+      "veg": true,
+      "spicy": true,
+      "healthyPreference": false,
+      "budget": 300
+    },
+    "orderHistory": [
+      {
+        "orderId": "ORD_200",
+        "date": "2026-03-10",
+        "items": [
+          {
+            "id": 13,
+            "name": "Veg Noodles",
+            "qty": 2,
+            "price": 130
+          },
+          {
+            "id": 15,
+            "name": "Gobi Manchurian",
+            "qty": 1,
+            "price": 160
+          }
+        ],
+        "total": 420
+      }
+    ],
+    "favoriteItems": [
+      11,
+      13,
+      15
+    ],
+    "frequentCategories": [
+      "Chinese"
+    ],
+    "geminiLogs": []
+  },
+  {
+    "userId": "user_003",
+    "preferences": {
+      "veg": true,
+      "spicy": false,
+      "healthyPreference": true,
+      "budget": 400
+    },
+    "orderHistory": [
+      {
+        "orderId": "ORD_300",
+        "date": "2026-03-05",
+        "items": [
+          {
+            "id": 23,
+            "name": "Mango Lassi",
+            "qty": 1,
+            "price": 80
+          },
+          {
+            "id": 29,
+            "name": "Tender Coconut Water",
+            "qty": 1,
+            "price": 60
+          }
+        ],
+        "total": 140
+      }
+    ],
+    "favoriteItems": [
+      23,
+      24,
+      27,
+      29
+    ],
+    "frequentCategories": [
+      "Beverages"
+    ],
+    "geminiLogs": []
+  }
+]
